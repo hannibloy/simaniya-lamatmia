@@ -436,14 +436,14 @@ body{
   </div>
 
   <div class="sec-label">הסדרה מול מל"מ</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t01" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">קביעת מועד לראיון עם נציג/ת מל"מ</div>
       <div class="task-desc">תיאום פגישה עם הגורם האחראי לקליטת מטמיעות</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t02" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">השתתפות בראיון קליטה והתקשרות חוזית</div>
@@ -452,7 +452,7 @@ body{
   </div>
 
   <div class="sec-label">שיבוץ ומועדים</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t03" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">שיבוץ בטופס הטמעה</div>
@@ -460,7 +460,7 @@ body{
       <a class="task-link" href="https://forms.gle/MawBuxM7QcVUwhQbA" target="_blank" onclick="event.stopPropagation();">📋 טופס שיבוץ</a>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t04" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">קביעת מועד הטמעות בבתי הספר</div>
@@ -470,14 +470,14 @@ body{
   </div>
 
   <div class="sec-label">הדרכות רענון</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t05" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">השתתפות בהדרכת רענון — מחזור א׳</div>
       <div class="task-desc">הדרכה קבוצתית לכלל המטמיעות — פעמיים בשנה</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t06" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">השתתפות בהדרכת רענון — מחזור ב׳</div>
@@ -486,7 +486,7 @@ body{
   </div>
 
   <div class="sec-label">דיווח שעות</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t07" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">דיווח שעות — טופס פנימי</div>
@@ -494,7 +494,7 @@ body{
       <a class="task-link" href="https://docs.google.com/forms/d/1T0iiZ8_anb3uGYs0FwBDYe527yOdt2IUw3w7-FwVsTo/edit" target="_blank" onclick="event.stopPropagation();">📤 טופס פנימי</a>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t08" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">דיווח שעות — מערכת מל"מ</div>
@@ -521,7 +521,7 @@ body{
   </div>
 
   <div class="sec-label">קריאה ולמידה מקדימה</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t09" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">קריאת מסמך מדיניות צל"ח העדכני</div>
@@ -529,7 +529,7 @@ body{
       <a class="task-link" href="https://drive.google.com/drive/u/0/folders/1bUmGutF1b91VGmBmSGSBOHxoKQaMnHPY" target="_blank" onclick="event.stopPropagation();">📂 תיקיית חומרים</a>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t10" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">היכרות עם מודל ההטמעה — שלבים ותהליכים</div>
@@ -558,7 +558,7 @@ body{
   <div class="note-box">👥 <strong>משתתפים:</strong> מנהל/ת בית הספר · יועץ/ת · גורם מהצוות הצל"חי שהמנהל בחר</div>
 
   <div class="sec-label">בניית תיק מטמיעה אישי</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t11" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">בניית תיק מטמיעה אישי לבית הספר</div>
@@ -567,28 +567,28 @@ body{
   </div>
 
   <div class="sec-label">מטרות השיחה</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t12" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">היכרות עם בית הספר, סיפורו ומרכיביו הייחודיים</div>
       <div class="task-desc">הבנת הרקע, ההיסטוריה והסיפור הייחודי של בית הספר</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t13" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">מיפוי כוחות וחוזקות בית הספר</div>
       <div class="task-desc">זיהוי נכסים, משאבים וחוזקות קיימים לבנייה עליהם</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t14" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">מיפוי אתגרים ייחודיים</div>
       <div class="task-desc">הבנת האתגרים הספציפיים של בית הספר שדורשים התייחסות מיוחדת</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t15" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">שיחת תיאום ציפיות עם ההנהלה</div>
@@ -597,7 +597,7 @@ body{
   </div>
 
   <div class="sec-label">עדכון תאריכים</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t16" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">תיעוד נתוני השיחה הראשונה</div>
@@ -625,7 +625,7 @@ body{
   </div>
 
   <div class="sec-label">הכנה</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t17" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">הכנת תכנית מפגש מותאמת לצוות צל"ח</div>
@@ -633,7 +633,7 @@ body{
       <a class="task-link" href="https://drive.google.com/drive/u/0/folders/1bUmGutF1b91VGmBmSGSBOHxoKQaMnHPY" target="_blank" onclick="event.stopPropagation();">📂 תבניות מפגש</a>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t18" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">הכנת חומרי פעילות וערכת כלים לצוות</div>
@@ -642,14 +642,14 @@ body{
   </div>
 
   <div class="sec-label">קיום המפגש</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t19" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">קיום מפגש הטמעה עם צוות צל"ח המורחב</div>
       <div class="task-desc">הנחיה, תרגול, העברת ידע ועקרונות לצוות כולו</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t20" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">תיעוד נקודות מרכזיות שעלו במפגש</div>
@@ -658,7 +658,7 @@ body{
   </div>
 
   <div class="sec-label">עדכון תאריכים</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t21" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">דיווח מועד מפגש צוות צל"ח</div>
@@ -686,14 +686,14 @@ body{
   </div>
 
   <div class="sec-label">תיאום והכנה</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t22" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">תיאום מפגש עם צוות בית הספר המורחב</div>
       <div class="task-desc">תאום עם ההנהלה על מועד, מסגרת ומשתתפים</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t23" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">התאמת תכנית המפגש לקהל הרחב</div>
@@ -703,14 +703,14 @@ body{
   </div>
 
   <div class="sec-label">קיום המפגש</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t24" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">קיום מפגש עם הצוות החינוכי כולו</div>
       <div class="task-desc">חיזוק ערכי חוסן ותחושת שייכות לעקרונות צל"ח</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t25" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">חלוקת חומרים ומשאבים לצוות</div>
@@ -719,7 +719,7 @@ body{
   </div>
 
   <div class="sec-label">עדכון תאריכים</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t26" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">דיווח מועד מפגש הצוות החינוכי</div>
@@ -747,14 +747,14 @@ body{
   </div>
 
   <div class="sec-label">איסוף משוב</div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t27" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">שיחת משוב עם ההנהלה</div>
       <div class="task-desc">פגישת סיום עם מנהל/ת בית הספר — הערכת התהליך ותכנון המשך</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t28" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">מילוי שאלון משוב לאחר הטמעה</div>
@@ -762,21 +762,21 @@ body{
       <a class="task-link" href="https://forms.gle/B7pp1wUL9FANQ6UU7" target="_blank" onclick="event.stopPropagation();">📊 טופס משוב</a>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t29" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">רפלקציה אישית — מה עבד ומה לשפר</div>
       <div class="task-desc">כתיבה פנימית על נקודות חוזק, אתגרים ולמידה לתהליך הבא</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t30" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">כתיבת דוח סיום הטמעה</div>
       <div class="task-desc">תיעוד מלא של התהליך — פעילויות, ממצאים, המלצות ולקחים</div>
     </div>
   </div>
-  <div class="task-card" onclick="toggle(this)">
+  <div class="task-card" data-id="t31" onclick="toggle(this)">
     <div class="task-cb"></div>
     <div class="task-body">
       <div class="task-title">שיחת סגירה עם הצוות ✨</div>
@@ -875,14 +875,13 @@ body{
 // לאחר הגדרת Apps Script, הדביקי את ה-URL כאן:
 const SHEETS_URL = 'YOUR_WEBAPP_URL_HERE';
 
-const STORE = 'tzalach_v3';
+const STORE = 'tzalach_v4';
 let state = {};
 try{ state = JSON.parse(localStorage.getItem(STORE)||'{}'); }catch(e){}
 function save(){ localStorage.setItem(STORE,JSON.stringify(state)); }
 
 function toggle(card){
-  const t = card.querySelector('.task-title').textContent.trim();
-  const id = 'T_'+btoa(encodeURIComponent(t)).slice(0,24);
+  const id = card.dataset.id;
   state[id] = !state[id];
   applyCard(card,state[id]);
   save(); updateProgress();
@@ -895,8 +894,7 @@ function applyCard(card,done){
 function restoreAll(){
   document.querySelectorAll('.task-card').forEach(card=>{
     if(card.id==='profileCard') return;
-    const t=card.querySelector('.task-title').textContent.trim();
-    const id='T_'+btoa(encodeURIComponent(t)).slice(0,24);
+    const id=card.dataset.id;
     if(state[id]) applyCard(card,true);
   });
   if(state['profile_done']){
